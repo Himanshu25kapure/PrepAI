@@ -1,0 +1,112 @@
+.stats-card {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-lg);
+    background: var(--gradient-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    transition: all var(--transition-base);
+    position: relative;
+    overflow: hidden;
+}
+
+.stats-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    opacity: 0.8;
+}
+
+.stats-card-primary::before {
+    background: var(--gradient-primary);
+}
+
+.stats-card-success::before {
+    background: var(--gradient-secondary);
+}
+
+.stats-card-warning::before {
+    background: var(--color-warning);
+}
+
+.stats-card-info::before {
+    background: var(--color-info);
+}
+
+.stats-card:hover {
+    border-color: var(--color-border-light);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+.stats-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: var(--radius-lg);
+    flex-shrink: 0;
+}
+
+.stats-card-primary .stats-card-icon {
+    background: rgba(99, 102, 241, 0.15);
+    color: var(--color-primary);
+}
+
+.stats-card-success .stats-card-icon {
+    background: rgba(16, 185, 129, 0.15);
+    color: var(--color-secondary);
+}
+
+.stats-card-warning .stats-card-icon {
+    background: rgba(245, 158, 11, 0.15);
+    color: var(--color-warning);
+}
+
+.stats-card-info .stats-card-icon {
+    background: rgba(59, 130, 246, 0.15);
+    color: var(--color-info);
+}
+
+.stats-card-content {
+    flex: 1;
+}
+
+.stats-card-label {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    margin-bottom: var(--spacing-xs);
+}
+
+.stats-card-value {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.stats-card-total {
+    font-size: var(--font-size-lg);
+    font-weight: 400;
+    color: var(--color-text-muted);
+}
+
+.stats-card-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: var(--radius-md);
+    color: var(--color-text-muted);
+    transition: all var(--transition-fast);
+}
+
+.stats-card-link:hover {
+    background: var(--color-bg-hover);
+    color: var(--color-text-primary);
+}

@@ -1,0 +1,194 @@
+.irs-widget {
+    height: 100%;
+}
+
+.irs-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+}
+
+.irs-title {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-size: var(--font-size-lg);
+    font-weight: 600;
+}
+
+.irs-title-icon {
+    color: var(--color-primary);
+}
+
+/* Score Circle */
+.irs-score-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+.irs-score-circle {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    margin-bottom: var(--spacing-md);
+}
+
+.irs-score-svg {
+    width: 100%;
+    height: 100%;
+    transform: rotate(-90deg);
+}
+
+.irs-score-bg {
+    fill: none;
+    stroke: var(--color-bg-tertiary);
+    stroke-width: 8;
+}
+
+.irs-score-progress {
+    fill: none;
+    stroke-width: 8;
+    stroke-linecap: round;
+    transition: stroke-dasharray 1s ease;
+}
+
+.irs-score-circle.excellent .irs-score-progress {
+    stroke: var(--color-success);
+}
+
+.irs-score-circle.good .irs-score-progress {
+    stroke: var(--color-primary);
+}
+
+.irs-score-circle.fair .irs-score-progress {
+    stroke: var(--color-warning);
+}
+
+.irs-score-circle.needs-work .irs-score-progress {
+    stroke: var(--color-error);
+}
+
+.irs-score-value {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.irs-score-number {
+    font-size: var(--font-size-4xl);
+    font-weight: 800;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.irs-score-label {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+}
+
+.irs-message {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+    text-align: center;
+}
+
+/* Breakdown */
+.irs-breakdown {
+    margin-bottom: var(--spacing-lg);
+}
+
+.irs-breakdown-title {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: var(--spacing-md);
+}
+
+.irs-breakdown-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-sm);
+}
+
+.irs-breakdown-label {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    width: 130px;
+    font-size: var(--font-size-sm);
+    color: var(--color-text-secondary);
+}
+
+.irs-breakdown-bar {
+    flex: 1;
+    height: 6px;
+    background: var(--color-bg-tertiary);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.irs-breakdown-fill {
+    height: 100%;
+    border-radius: var(--radius-full);
+    transition: width 0.5s ease;
+}
+
+.irs-breakdown-fill.primary {
+    background: var(--gradient-primary);
+}
+
+.irs-breakdown-fill.success {
+    background: var(--gradient-secondary);
+}
+
+.irs-breakdown-fill.warning {
+    background: var(--color-warning);
+}
+
+.irs-breakdown-fill.info {
+    background: var(--color-info);
+}
+
+.irs-breakdown-value {
+    width: 40px;
+    text-align: right;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-text-primary);
+}
+
+/* Quick Stats */
+.irs-quick-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+    padding-top: var(--spacing-lg);
+    border-top: 1px solid var(--color-border);
+}
+
+.irs-quick-stat {
+    text-align: center;
+}
+
+.irs-quick-value {
+    display: block;
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.irs-quick-label {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+}
